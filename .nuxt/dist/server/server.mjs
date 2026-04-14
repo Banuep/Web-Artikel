@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/ega01/Downloads/dudung-news/dudung-news/node_modules/@nuxt/vite-builder/dist/vite-node-entry.mjs"
